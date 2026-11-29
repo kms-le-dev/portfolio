@@ -37,6 +37,7 @@ import saasSosVideo from '../assets/optimized/videos/saas-sos.mp4';
 import gsfGestionVideo from '../assets/optimized/videos/gsf-gestion.mp4';
 import ferkeVideo from '../assets/optimized/videos/ferke.mp4';
 import poissonnerie from '../assets/optimized/poissonnerie.webp';
+import odhticket from '../assets/optimized/odhticket.webp';
 
 
 
@@ -77,6 +78,15 @@ export default function Projects({ showAll = false }) {
   }, [activeVideo]);
 
   const projects = [
+  {
+      id: 20,
+      key: 'ODH TICKET',
+      image: odhticket,
+      title: 'ODH-TICKET',
+      description: 'Application de prise de ticket concernant des problemes sur des sites ou applications...',
+      link: 'https://odhticket.ct.ws', 
+      technologies: ['PHP', 'CSS', 'MySQL']
+    },
     {
       id: 19,
       key: 'Gestion de Poissonnerie',
@@ -360,7 +370,7 @@ export default function Projects({ showAll = false }) {
     <>
     <div className="projects-container">
       <div className="projects-content">
-        <h2 className="projects-main-title">Tous mes projets (26)</h2>
+        <h2 className="projects-main-title">Tous mes projets (27)</h2>
         <div className="project-filters" role="group" aria-label="Filtrer les projets">
           {projectFilters.map((filter) => (
             <button
