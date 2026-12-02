@@ -92,29 +92,24 @@ const skills = [
 
 const experience = [
   {
-    period: '2024 — Aujourd’hui',
+    period: '2020 — Aujourd’hui',
     title: 'Développeur Fullstack / Freelance',
     place: 'Indépendant',
     text: 'Conception et livraison de sites web, applications métier, outils de gestion et solutions mobiles pour des projets à forte valeur ajoutée.',
   },
   {
-    period: '2024 — Aujourd’hui',
+    period: '2024 — 2026',
     title: 'Consultant IT • Winlogic',
     place: 'Abidjan',
     text: 'Accompagnement des utilisateurs, paramétrage applicatif, support quotidien et amélioration des workflows métiers.',
   },
   {
-    period: '2020 — 2024',
+    period: '2020 — 2022',
     title: 'Développeur Fullstack',
     place: 'AFROTECHPLUS',
     text: 'Création de sites vitrine, e-commerce, applications de gestion et solutions web sur mesure.',
   },
-  {
-    period: '2018 — 2020',
-    title: 'Gérant de cyber / répétiteur',
-    place: 'Abobo Baoulé',
-    text: 'Gestion d’un espace numérique, accompagnement technique et soutien pédagogique en informatique.',
-  },
+  
 ];
 
 const process = [
@@ -593,7 +588,7 @@ function HomeLayout() {
           <div className="proof-grid">
               <article className="proof-card">
                 <span className="proof-card__label">Portfolio</span>
-                <h3>25 projets présentés</h3>
+                <h3>27 projets présentés</h3>
                 <p>Sites vitrines, plateformes de gestion et applications web ou mobiles, avec leur description et leur stack.</p>
               </article>
               <article className="proof-card">
